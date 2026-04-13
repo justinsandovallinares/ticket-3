@@ -1,0 +1,43 @@
+body {
+    background: #ffcccc;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 350px;
+    margin: 60px auto;
+    padding: 20px;
+    background: #f8f1b5;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #008cff;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #006bcc;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+p {
+    text-align: center;
+    color: green;
+    font-weight: bold;
+}

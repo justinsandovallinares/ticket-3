@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discount Engine</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Discount Engine</h1>
+
+        <label>Monto de compra:</label>
+        <input type="number" id="purchaseAmount" placeholder="Ingresa el monto">
+
+        <label>Valor del cupón (%):</label>
+        <input type="number" id="couponValue" placeholder="Ej: 5 para 5%">
+
+        <button onclick="calculateDiscount()">Calcular Precio Final</button>
+
+        <h2 id="result"></h2>
+        <p id="couponMsg"></p>
+    </div>
+
+    <script src="js/index.js"></script>
+</body>
+</html>
